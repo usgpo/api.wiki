@@ -1,5 +1,3 @@
-# Transition Guide
-
 In December 2018, FDsys will be retired and **govinfo** will be the only interface to retrieve newly added or updated content and metadata. This document provides examples of how to migrate to **govinfo** tools in order to get the most recently added or updated content. 
 
 See the 
