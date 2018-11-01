@@ -9,8 +9,8 @@ This will provide some additional resources for folks interested in using variou
 - [help](https://www.govinfo.gov/help) - general overview of content, metadata, search fields for **govinfo** content.
   - [url structure](https://www.govinfo.gov/help/url-structure) - understand the govinfo URL structure for different resources
 
-##Transitioning from FDsys
+## Transitioning from FDsys
 
-See our [Transition guide] for some tips on how to switch from FDsys sitemaps to **govinfo** sitemaps or the **govinfo** API. This will be a living document with updates over the coming weeks. 
+See our [Transition guide](/usgpo/api/wiki/Transition-Guide) for some tips on how to switch from FDsys sitemaps to **govinfo** sitemaps or the **govinfo** API. This will be a living document with updates over the coming weeks. 
 
 
