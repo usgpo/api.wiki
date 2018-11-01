@@ -1,8 +1,10 @@
 In December 2018, FDsys will be retired and **govinfo** will be the only interface to retrieve newly added or updated content and metadata. This document provides examples of how to migrate to **govinfo** tools in order to get the most recently added or updated content. 
 
-See the 
+FDsys and **govinfo** are two different interfaces to the same repository of content and metadata. 
 
-This guide is specifically to help developers and data partners understand options for accessing **govinfo** content and metadata in g 
+This guide is specifically to help developers and data partners understand options for accessing **govinfo** content and metadata. 
+
+Below are some examples for retrieving Congressional Bills and related Bill Status information from govinfo. Similar processes could be used to retrieve other collections. 
 
 - [Retrieving Congressional Bills data](#retrieving-Bill-data)
    - [govinfo API](#govinfo-API)
@@ -110,7 +112,7 @@ Notice the download section. If you request one of those links, you'll retrieve 
 
 If you know which format you want to retrieve (and know that it will be available if the packageId exists), you could also just construct the necessary links from the collections service via the `packageId` element.
 
-`https://api.govinfo.gov/packages/{{packageId}}/{{contentType}}`
+`https://api.govinfo.gov/packages/{{packageId}}/{{contentType}}` (include your API key via header or path)
 
 ### govinfo BILLS Sitemaps
 Note that sitemaps organization has changed from FDsys to govinfo. Now there is no top-level year sitemap. Sitemaps are organized by collection then collection year:
